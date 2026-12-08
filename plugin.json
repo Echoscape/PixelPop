@@ -1,0 +1,33 @@
+{
+  "name": "Pixel Pop",
+  "manufacturer": "ECHOSCAPE",
+  "version": "1.0.0",
+  "format": "vst2",
+  "kind": "effect",
+  "uid": "EC4p",
+  "numInputs": 2,
+  "numOutputs": 2,
+  "category": "Effect",
+  "shortName": "Pixel Pop",
+  "knobs": [
+    {
+      "parameter": 1,
+      "label": "Mix"
+    },
+    {
+      "parameter": 15,
+      "label": "Swing"
+    },
+    {
+      "parameter": 0,
+      "label": "Volume"
+    }
+  ],
+  "shiftKnobs": [],
+  "file32": "VST/pixel-pop-arm32.so",
+  "file64": "VST/pixel-pop-arm64.so",
+  "description": "Pixel Pop: an 11-lane step-sequenced glitch multi-effect (retrigger, reverser, tape stop, stretcher, shuffler, lofi, distortion, gater, delay, modulator, randomizer) that loads Glitch 2 preset banks.",
+  "author": "ECHOSCAPE",
+  "url": "",
+  "license": "MIT"
+}
