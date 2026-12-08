@@ -6,7 +6,7 @@
 
 ## Download
 
-Get **`pixel-pop-1.0.0-mpc.zip`** from the [Releases](../../releases) page. Unzip it and copy the
+Download **[`pixel-pop-1.0.0-mpc.zip`](https://github.com/Echoscape/PixelPop/raw/main/download/pixel-pop-1.0.0-mpc.zip)** (also in the [`download`](download/) folder). Unzip it and copy the
 `ECHOSCAPE - VST - Pixel Pop` folder into **VST2 Plugins** on your MPC drive.
 
 ## Screenshots
